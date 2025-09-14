@@ -1,0 +1,9 @@
+Date,Account,Type,Amount,Description,TxID
+2025-09-14,Furniture,Debit,10000.0,furniture purchased,0ff90b06-d5a1-4861-aaa6-57187cc28c95
+2025-09-14,Cash,Credit,10000.0,furniture purchased,0ff90b06-d5a1-4861-aaa6-57187cc28c95
+2025-09-16,Rent Expense,Debit,5000.0,rent paid,f0f1cce5-b1dd-49c2-8a29-59069a751195
+2025-09-16,Bank,Credit,5000.0,rent paid,f0f1cce5-b1dd-49c2-8a29-59069a751195
+2025-09-16,Sales,Debit,15000.0,sales ,aa2a515d-a601-4f10-8d39-6a2cad410417
+2025-09-16,Bank,Credit,15000.0,sales ,aa2a515d-a601-4f10-8d39-6a2cad410417
+2025-09-14,Cash,Debit,100000.0,owner investment,002a4ffd-8460-408c-8501-da609f8068ae
+2025-09-14,Capital,Credit,100000.0,owner investment,002a4ffd-8460-408c-8501-da609f8068ae

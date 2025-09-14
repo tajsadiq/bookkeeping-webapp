@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Journal & Trial Balance</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+<header>
+    <h1>📖 Journal Entries</h1>
+    
+    <nav>
+        <a href="/">Home</a> |
+        <a href="/journal">Journal & Trial Balance</a> |
+        <a href="/charts">Charts</a> |
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+<main>
+    <table>
+        <tr>
+            <th>Debit Account</th>
+            <th>Debit Amount</th>
+            <th>Credit Account</th>
+            <th>Credit Amount</th>
+        </tr>
+        {% for e in entries %}
+        <tr>
+            <td>{{ e.debit_account }}</td>
+            <td>{{ e.debit_amount }}</td>
+            <td>{{ e.credit_account }}</td>
+            <td>{{ e.credit_amount }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <h2>📊 Trial Balance</h2>
+    <table>
+        <tr>
+            <th>Account</th>
+            <th>Balance</th>
+        </tr>
+        {% for t in trial_balance %}
+        <tr>
+            <td>{{ t.account }}</td>
+            <td>{{ t.balance }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</main>
+</body>
+</html>

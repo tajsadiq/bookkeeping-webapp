@@ -1,0 +1,10 @@
+Account,AcctType
+Cash,Asset
+Bank,Asset
+Capital,Equity
+Service Revenue,Revenue
+Sales,Revenue
+Rent Expense,Expense
+Utilities Expense,Expense
+Equipment,Asset
+Furniture,Asset

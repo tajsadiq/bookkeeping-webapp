@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Revenue & Expense Charts</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+<header>
+    <h1>📊 Financial Charts</h1>
+    <nav>
+        <a href="/">Home</a> |
+        <a href="/journal">Journal & Trial Balance</a> |
+        <a href="/charts">Charts</a> |
+        <a href="/contact">Contact</a>
+    </nav>
+</header>
+<main>
+    <h2>Revenue</h2>
+    <img src="data:image/png;base64,{{ rev_chart }}" alt="Revenue Chart">
+
+    <h2>Expenses</h2>
+    <img src="data:image/png;base64,{{ exp_chart }}" alt="Expenses Chart">
+</main>
+</body>
+</html>
